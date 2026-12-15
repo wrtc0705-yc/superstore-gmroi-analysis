@@ -1,4 +1,4 @@
-Copyright (c) 2026 <你的名字或 GitHub 帳號>. All rights reserved.
+Copyright (c) 2026 wrtc0705-yc. All rights reserved.
 
 This repository is published for viewing and reference only.
 
@@ -10,8 +10,8 @@ copyright holder.
 Viewing this repository on GitHub, and forking it as permitted by the GitHub
 Terms of Service, is allowed. Forking does not grant any additional rights.
 
-Third-party data: The source dataset (a Superstore dataset from Kaggle) remains
-subject to its original license. AccurateStore.xlsx is synthetic data generated
-by an LLM based on that dataset and does not represent real business data.
+Third-party data: The source dataset (Tableau's Superstore sample data)
+remains subject to its original terms. The data files in this repository are
+derived from it and do not represent real business data.
 
 本專案僅供參閱。未經著作權人書面同意，不得複製、改作、散布或商業使用。
