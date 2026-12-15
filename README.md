@@ -55,7 +55,7 @@
 ├── data/
 │   ├── AccurateStore.xlsx
 │   ├── GMROI_input_BI.xlsx
-│   └── SampleSepart-superstore-data.xlsx(kaggle下載)
+│   └── SampleSepart-superstore-data.xlsx(自行kaggle下載)
 ├── notebook/
 │   └── 09Mprogram.ipynb
 ├── presentation/
